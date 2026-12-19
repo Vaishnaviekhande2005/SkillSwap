@@ -274,9 +274,9 @@ Common API errors use a JSON `message` field. Validation failures may also inclu
 
 ## Screenshots
 
-Screenshots are not included in this repository yet. Add approved captures of the landing page, Explore Skills, dashboard, skill management, exchange requests and settings here when available.
+## Screenshots
 
-## Development activities
+Screenshots of CodeZero architecture analysis, backend testing, frontend quality checks and security review are available in the [SkillSwap Evidence](./skillswap_evidence/) folder.
 
 1. Built the responsive React and TypeScript application pages and shared UI components.
 2. Developed Express REST endpoints with Mongoose models, validation and MongoDB persistence.
@@ -291,3 +291,47 @@ Screenshots are not included in this repository yet. Add approved captures of th
 - Add member feedback, ratings and moderation workflows.
 - Add cursor-based pagination for larger skill and request collections.
 - Add automated frontend component and browser end-to-end test coverage.
+## CodeZero Usage and Development Evidence
+
+CodeZero (Frigga Labs) was used during the development and quality assessment of the SkillSwap project to analyze the codebase, validate functionality, and review security practices.
+
+### Activities Performed
+
+**1. Project Architecture Analysis**
+- Analyzed the overall project architecture.
+- Reviewed frontend and backend structure.
+- Examined API communication and database integration.
+- Identified the major modules and their responsibilities.
+
+**2. Backend Testing**
+- Executed the backend test suite using `npm test`.
+- Verified authentication, authorization, user management, skills, and exchange requests.
+- Result: 1 test passed, 0 failed.
+
+**3. Frontend Quality Checks**
+- Executed ESLint to check code quality.
+- Performed TypeScript type checking.
+- Generated the production build.
+- Results:
+  - Lint: Passed.
+  - Typecheck: Passed.
+  - Build: Passed.
+
+**4. Security Review**
+- Reviewed authentication and authorization mechanisms.
+- Examined password hashing and JWT-based authentication.
+- Reviewed input validation, CORS, and account protection.
+- Identified additional security-hardening opportunities.
+
+### Evidence
+
+Screenshots of the CodeZero activities and their results are available in the [SkillSwap Evidence](./skillswap_evidence/) folder.
+### Security Improvement Status
+
+The following improvements were identified for further consideration:
+
+- Stronger JWT secret validation.
+- JWT issuer and audience claim validation.
+- Content Security Policy (CSP) and Cache-Control headers.
+
+These improvements are recommendations from the security review and should not be considered implemented until the changes are completed and tested.
